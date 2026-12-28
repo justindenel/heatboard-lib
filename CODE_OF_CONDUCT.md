@@ -6,7 +6,7 @@ In short: be respectful, welcome different viewpoints, give and accept construct
 
 ## Reporting
 
-To report unacceptable behaviour, e-mail the maintainer at [heatboard.app@gmail.com](mailto:heatboard.app@gmail.com). Reports are handled confidentially.
+To report unacceptable behaviour, e-mail the maintainer at [contact@denel.dev](mailto:contact@denel.dev). Reports are handled confidentially.
 
 ## Enforcement
 
